@@ -1,0 +1,22 @@
+{
+  "compatibility": {
+    "projectIndependent": true
+  },
+  "components": {
+    "agents": [],
+    "skills": [],
+    "views": [
+      {
+        "id": "bye-bye",
+        "path": "views/bye-bye"
+      }
+    ]
+  },
+  "dependencies": {
+    "project": []
+  },
+  "id": "bye-bye-view",
+  "name": "Bye Bye View",
+  "schemaVersion": 1,
+  "version": "0.1.0"
+}
